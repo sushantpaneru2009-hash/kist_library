@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# Django / databases / secrets
+*.sqlite3
+db.sqlite3
+.env
+
+# PyInstaller / build artifacts
+build/
+dist/
+**/build/
+**/dist/
+*.spec
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
